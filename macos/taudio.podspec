@@ -14,7 +14,8 @@ A complete api for audio playback and recording. Member of the `Tau` Family. Aud
   s.author           = { 'Your Company' => 'email@example.com' }
 
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
+  # 源码与 Swift Package Manager (taudio/Package.swift) 共用同一份文件。
+  s.source_files = 'taudio/Sources/taudio/**/*.swift'
 
   # If your plugin requires a privacy manifest, for example if it collects user
   # data, update the PrivacyInfo.xcprivacy file to describe your plugin's

@@ -13,8 +13,9 @@ A complete api for audio playback and recording. Member of the `Tau` Family. Aud
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Canardoux' => 'larpoux@gmail.com' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
-  s.public_header_files = 'Classes/**/*.h'
+  # 源码与 Swift Package Manager (taudio/Package.swift) 共用同一份文件。
+  s.source_files = 'taudio/Sources/taudio/**/*.{h,m,mm}'
+  s.public_header_files = 'taudio/Sources/taudio/include/**/*.h'
   s.dependency 'Flutter'
   s.platform = :ios, '12.0'
 
