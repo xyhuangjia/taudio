@@ -2,7 +2,7 @@ name: taudio
 description: "A complete api for audio playback and recording. Member of the `Tau` Family. Audio player, audio recorder. Pray for Ukraine."
 version: 10.3.8
 homepage: https://taudio.canardoux.xyz/
-repository: https://github.com/canardoux/taudio
+repository: https://github.com/xyhuangjia/taudio
 
 environment:
   sdk: ^3.7.2

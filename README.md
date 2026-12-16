@@ -5,7 +5,7 @@
 - ## The CHANGELOG [is here](https://taudio.canardoux.xyz/tau/CHANGELOG.html)
 
 
-## Swift Package Manager 支持（本地 fork）
+## Swift Package Manager 支持（[xyhuangjia/taudio](https://github.com/xyhuangjia/taudio) fork）
 
 本 fork 为 iOS 与 macOS 补充了 Swift Package Manager 支持：
 
@@ -14,15 +14,14 @@
 - `flutter_sound_core` 的 `Flauto.h` 与 `FlautoPlayer.mm` 补齐了原先由 CocoaPods 前缀头注入的 Foundation / UIKit 导入，使其不再依赖前缀头。
 - 原 iOS 模板里的 `TaudioPlugin.swift` 未被注册（真实插件类是 Objective-C++ 的 `FlutterSound`），且 SwiftPM target 不支持 Swift 与 Objective-C++ 混编，已移除。
 
-宿主工程开启 Swift Package Manager 后直接依赖本 fork 即可（Flutter 3.24+，`flutter config --enable-swift-package-manager`）。本地使用示例：
+宿主工程开启 Swift Package Manager 后，用下面的 GitHub 地址依赖本 fork 即可（Flutter 3.24+，`flutter config --enable-swift-package-manager`）：
 
 ```yaml
 dependencies:
-  taudio: ^10.3.8
-
-dependency_overrides:
   taudio:
-    path: ../taudio
+    git:
+      url: https://github.com/xyhuangjia/taudio.git
+      ref: master
 ```
 
 Android、Linux、Windows 与 Web 的实现未做改动。
